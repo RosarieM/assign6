@@ -1,0 +1,78 @@
+---
+title: "Assignment 6 Checkout Policies and Trust Signals"
+author: "Rosarie Maramag"
+date: "today"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+---
+
+## 1 Checkout Review Evidence
+
+Below is a screenshot confirming the review of the checkout shipping and payment settings within the Shopify Admin dashboard.
+
+![Shopify Checkout Settings Review](checkout_settings.png)
+
+*Note Real payment processing was not activated as per assignment instructions*
+
+***
+
+## 2 Shipping and Pickup Information
+
+### Shipping and Delivery Policy
+* **Processing Time:** All orders are processed within 1 to 2 business days. Orders are not shipped or delivered on weekends or holidays.
+* **Shipping Rates:** Standard shipping (3 to 5 business days) is flat rate $5.99 across the domestic United States. Free shipping is provided for orders over $50.
+* **Order Tracking:** Once your order has shipped you will receive an email confirmation containing a tracking number.
+* **Local In Store Pickup:** Free local pickup is available at our storefront during regular operating hours (Monday through Friday 9:00 AM to 5:00 PM). You will receive an email notification when your order is ready for pickup.
+
+***
+
+## 3 Return and Refund Policy
+
+### 30 Day Return Policy
+We want you to be completely satisfied with your purchase!
+* **Eligibility:** Returns are accepted within 30 days of the delivery date. To be eligible for a return your item must be unused in the same condition that you received it and in its original packaging.
+* **Return Process:** To initiate a return please contact us at support@yourstore.com with your order number. Customers are responsible for return shipping fees unless the item arrived damaged or defective.
+* **Refunds:** Once your return is received and inspected we will notify you of the approval or rejection of your refund. If approved your refund will be processed to your original method of payment within 5 to 7 business days.
+
+***
+
+## 4 Privacy Policy and Customer Data Statement
+
+### Customer Data and Privacy Statement
+Your privacy is important to us. This statement outlines how we handle customer data:
+* **Information Collection:** We collect personal information such as your name shipping address email address and payment details solely for order processing fulfillment and customer support.
+* **Data Security:** All transactions are processed using industry standard SSL encryption. Payment card details are securely handled by payment processors and are never stored directly on our servers.
+* **Third Party Sharing:** We do not sell trade or rent your personal information to third parties. Data is shared only with essential service providers required to fulfill your order.
+
+***
+
+## 5 Contact Information
+
+We are here to help! If you have any questions feel free to reach out to us through any of the following channels:
+
+* **Email:** support@yourstore.com
+* **Phone:** (555) 123 4567
+* **Store Address:** 3801 W Temple Ave Pomona CA 91768
+* **Business Hours:** Monday through Friday 9:00 AM to 5:00 PM PST
+
+***
+
+## 6 Trust Signals Reflection
+
+Trust signals play a pivotal role in bridging the confidence gap that naturally exists during online shopping. By displaying explicit shipping timelines a clear 30 day return policy transparent data privacy terms and verifiable contact details customers feel assured that the business is legitimate and accountable. Clear policies eliminate ambiguity reducing purchase anxiety and lower checkout abandonment rates. When shoppers know exactly how their personal information is protected and how issues will be resolved if a product falls short of expectations they are significantly more inclined to complete their purchase.
+
+***
+
+## 7 CPP Farm Store Application Reflection
+
+For an entity like the CPP Farm Store specific trust signals are crucial due to the nature of perishable agricultural goods local produce and community branding. First clear local pickup and local delivery instructions are paramount because customers need guarantees regarding product freshness and shelf life. Second explicit food quality safety and return policies provide immediate confidence to farm to table shoppers. Lastly highlighting authentic brand markers such as the Cal Poly Pomona institutional connection clear physical address details and transparent local sourcing statements validates the credibility of the store and reinforces community trust far more than standard retail badges would.
+
+***
+
+## Appendix
+
+* **GitHub Repository:** [View Project Repository](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME)
+* **Published Website:** [View Published Quarto Report](https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/)
